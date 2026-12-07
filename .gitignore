@@ -1,0 +1,11 @@
+.venv/
+.venv*/
+__pycache__/
+build/
+dist/
+recordings/
+.env
+*.exe
+*.dll
+*.obj
+*.log
