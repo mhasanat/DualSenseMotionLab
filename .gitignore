@@ -9,3 +9,11 @@ recordings/
 *.dll
 *.obj
 *.log
+
+# Local research notes and participant observations
+/HANDOFF.md
+/PROJECT_CONTEXT.md
+/plan.md
+/docs/phase-1.md
+/docs/recomp-integration.md
+/docs/squat-validation.md
